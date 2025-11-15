@@ -1,0 +1,4 @@
+Food: 300
+Transport: 150
+Shopping: 500
+Internet: 200
